@@ -1,0 +1,6 @@
+{
+  "name": "Bilim AI — Oʻquv kurslari va Sunʼiy intellekt platformasi",
+  "description": "Onlayn oʻquv kurslari, raqamli telefon bilan roʻyxatdan oʻtish, kurs xaridi, shaxsiy kabinet, tugash sanasi nazorati va Gemini sunʼiy intellekt ustoz platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
